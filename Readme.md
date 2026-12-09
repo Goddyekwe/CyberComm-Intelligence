@@ -396,7 +396,3 @@ The project uses the CIC-IDS2017 dataset from the Canadian Institute for Cyberse
 - Dataset: https://www.unb.ca/cic/datasets/ids-2017.html
 - scikit-learn: https://scikit-learn.org/
 - Streamlit: https://streamlit.io/
-
-## License
-
-Choose and add a licence before presenting the repository as open source. If you have not yet selected a licence, do not imply that reuse is automatically permitted. Also review the dataset's own terms and citation requirements separately from the licence for your code.
