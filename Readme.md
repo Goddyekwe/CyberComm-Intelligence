@@ -396,3 +396,13 @@ The project uses the CIC-IDS2017 dataset from the Canadian Institute for Cyberse
 - Dataset: https://www.unb.ca/cic/datasets/ids-2017.html
 - scikit-learn: https://scikit-learn.org/
 - Streamlit: https://streamlit.io/
+
+
+## License
+
+CyberComm Intelligence is proprietary software.
+All rights reserved. No permission is granted for
+unauthorised copying, modification, redistribution,
+or commercial use.
+
+See the [LICENSE](LICENSE) file for details.
