@@ -540,18 +540,34 @@ except Exception as error:
 # SIDEBAR
 # ============================================================
 
+
 with st.sidebar:
     st.markdown(
         """
-        <div class="brand">
-             CyberComm <span class="brand-accent">Intelligence</span>
+        <div style="text-align: center; margin-bottom: 15px;">
+            <img
+                src="assets/cybercomm-icon.png"
+                style="
+                    width: 180px;
+                    height: 180px;
+                    object-fit: contain;
+                    display: block;
+                    margin: 0 auto;
+                "
+            />
         </div>
-        <div class="sidebar-caption">
+
+        <div class="brand" style="text-align: center;">
+            CyberComm <span class="brand-accent">Intelligence</span>
+        </div>
+
+        <div class="sidebar-caption" style="text-align: center;">
             AI-DRIVEN NETWORK THREAT DETECTION & ANALYTICS
         </div>
         """,
         unsafe_allow_html=True,
     )
+
 
     st.divider()
 
