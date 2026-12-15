@@ -32,47 +32,6 @@ st.set_page_config(
 )
 
 
-st.logo(
-    "assets/cybercomm-icon.png",
-    size=72
-)
-st.markdown(
-    """
-    <style>
-    /* Center the logo in the sidebar header */
-    [data-testid="stSidebarHeader"] {
-        position: relative !important;
-        min-height: 105px !important;
-        height: 105px !important;
-        display: flex !important;
-        justify-content: flex-end !important;
-        align-items: center !important;
-    }
-
-    /* Position logo at the horizontal center */
-    [data-testid="stSidebarHeader"] img[data-testid="stLogo"] {
-        position: absolute !important;
-        left: 50% !important;
-        top: 50% !important;
-        transform: translate(-50%, -50%) !important;
-        height: 72px !important;
-        max-height: 72px !important;
-        width: auto !important;
-        max-width: calc(100% - 55px) !important;
-        object-fit: contain !important;
-        object-position: center !important;
-    }
-
-    /* Keep sidebar collapse button accessible on the right */
-    [data-testid="stSidebarCollapseButton"] {
-        margin-left: auto !important;
-        z-index: 10 !important;
-    }
-    </style>
-    """,
-    unsafe_allow_html=True
-)
-
 BASE_DIR = Path(__file__).resolve().parent.parent
 MODEL_PATH = BASE_DIR / "models" / "random_forest_ids.pkl"
 FEATURE_PATH = BASE_DIR / "models" / "model_features.pkl"
@@ -542,21 +501,22 @@ except Exception as error:
 
 
 with st.sidebar:
+
+    # Centered CyberComm logo
     st.markdown(
         """
-        <div style="text-align: center; margin-bottom: 15px;">
-            <img
-                src="assets/cybercomm-icon.png"
-                style="
-                    width: 180px;
-                    height: 180px;
-                    object-fit: contain;
-                    display: block;
-                    margin: 0 auto;
-                "
-            />
-        </div>
+        <div style="text-align: center; padding-top: 10px;">
+        """,
+        unsafe_allow_html=True,
+    )
 
+    st.image(
+        "assets/cybercomm-icon.png",
+        width=180,
+    )
+
+    st.markdown(
+        """
         <div class="brand" style="text-align: center;">
             CyberComm <span class="brand-accent">Intelligence</span>
         </div>
