@@ -31,6 +31,11 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
+st.logo(
+    "assets/cybercomm-icon.png",
+    size="large"
+)
+
 BASE_DIR = Path(__file__).resolve().parent.parent
 MODEL_PATH = BASE_DIR / "models" / "random_forest_ids.pkl"
 FEATURE_PATH = BASE_DIR / "models" / "model_features.pkl"
