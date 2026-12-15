@@ -507,7 +507,7 @@ with st.sidebar:
     st.markdown(
         """
         <div class="brand">
-            🛡️ CyberComm <span class="brand-accent">Intelligence</span>
+             CyberComm <span class="brand-accent">Intelligence</span>
         </div>
         <div class="sidebar-caption">
             AI-DRIVEN NETWORK THREAT DETECTION & ANALYTICS
