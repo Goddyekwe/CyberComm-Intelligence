@@ -36,7 +36,42 @@ st.logo(
     "assets/cybercomm-icon.png",
     size=72
 )
+st.markdown(
+    """
+    <style>
+    /* Center the logo in the sidebar header */
+    [data-testid="stSidebarHeader"] {
+        position: relative !important;
+        min-height: 105px !important;
+        height: 105px !important;
+        display: flex !important;
+        justify-content: flex-end !important;
+        align-items: center !important;
+    }
 
+    /* Position logo at the horizontal center */
+    [data-testid="stSidebarHeader"] img[data-testid="stLogo"] {
+        position: absolute !important;
+        left: 50% !important;
+        top: 50% !important;
+        transform: translate(-50%, -50%) !important;
+        height: 72px !important;
+        max-height: 72px !important;
+        width: auto !important;
+        max-width: calc(100% - 55px) !important;
+        object-fit: contain !important;
+        object-position: center !important;
+    }
+
+    /* Keep sidebar collapse button accessible on the right */
+    [data-testid="stSidebarCollapseButton"] {
+        margin-left: auto !important;
+        z-index: 10 !important;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True
+)
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 MODEL_PATH = BASE_DIR / "models" / "random_forest_ids.pkl"
