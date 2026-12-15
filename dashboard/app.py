@@ -33,7 +33,7 @@ st.set_page_config(
 
 st.logo(
     "assets/cybercomm-icon.png",
-    size="large"
+    size= 64
 )
 
 st.markdown(
