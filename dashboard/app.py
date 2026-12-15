@@ -36,6 +36,25 @@ st.logo(
     size="large"
 )
 
+st.markdown(
+    """
+    <style>
+    [data-testid="stSidebarHeader"] img[data-testid="stLogo"] {
+        height: 64px !important;
+        max-height: 64px !important;
+        width: auto !important;
+        object-fit: contain !important;
+    }
+
+    [data-testid="stSidebarHeader"] {
+        min-height: 85px !important;
+        align-items: center !important;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True
+)
+
 BASE_DIR = Path(__file__).resolve().parent.parent
 MODEL_PATH = BASE_DIR / "models" / "random_forest_ids.pkl"
 FEATURE_PATH = BASE_DIR / "models" / "model_features.pkl"
