@@ -26,7 +26,7 @@ from sklearn.metrics import (
 
 st.set_page_config(
     page_title="CyberComm Intelligence",
-    page_icon="🛡️",
+    page_icon="assets/cybercomm-icon.png",
     layout="wide",
     initial_sidebar_state="expanded",
 )
